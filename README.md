@@ -4,7 +4,7 @@
 
 
   <div align="center">
-  <img src="https://64.media.tumblr.com/46fa44b99cda0dbb62a4980ca30d2db4/bc785b81febafb31-8d/s1280x1920/045cf95c16fb17d1cace9e843dd73f883f6b8834.pnj"
+  <img src="https://64.media.tumblr.com/46fa44b99cda0dbb62a4980ca30d2db4/bc785b81febafb31-8d/s1280x1920/045cf95c16fb17d1cace9e843dd73f883f6b8834.pnj" <width=650>
 <p align="center">
   <img src="https://64.media.tumblr.com/df74b0fa65f6b0a8223fe6d6dada3f05/3222e0850ef12195-48/s640x960/03adc69f8b5529ca8c77ffc28c8175d20bfddce0.pnj"
     </div>
